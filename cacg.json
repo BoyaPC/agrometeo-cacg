@@ -1,128 +1,128 @@
 {
   "source": "cacg",
-  "fecha_publicacion": "04/11/26",
-  "periodo_hasta": "31/10/26",
+  "fecha_publicacion": "02/12/26",
+  "periodo_hasta": "30/11/26",
   "invernada": {
     "machos": [
       {
         "peso": "- 100",
-        "cabezas": 225,
-        "prom_kilo": 8501,
-        "max_kilo": 9400,
-        "min_kilo": 7600,
-        "prom_bulto": 806089,
-        "max_bulto": 940000,
-        "min_bulto": 670000
+        "cabezas": 36,
+        "prom_kilo": 7505,
+        "max_kilo": 8000,
+        "min_kilo": 6429,
+        "prom_bulto": 718378,
+        "max_bulto": 760000,
+        "min_bulto": 630000
       },
       {
         "peso": "100 a 130",
-        "cabezas": 911,
-        "prom_kilo": 7157,
-        "max_kilo": 8932,
-        "min_kilo": 4600,
-        "prom_bulto": 864234,
-        "max_bulto": 1020000,
-        "min_bulto": 542800
+        "cabezas": 887,
+        "prom_kilo": 7422,
+        "max_kilo": 9823,
+        "min_kilo": 6000,
+        "prom_bulto": 881320,
+        "max_bulto": 1110000,
+        "min_bulto": 700000
       },
       {
         "peso": "130 a 160",
-        "cabezas": 2935,
-        "prom_kilo": 6701,
-        "max_kilo": 8194,
-        "min_kilo": 5020,
-        "prom_bulto": 1000127,
-        "max_bulto": 1270000,
-        "min_bulto": 753000
-      },
-      {
-        "peso": "160 a 180",
-        "cabezas": 5254,
-        "prom_kilo": 6288,
-        "max_kilo": 8547,
-        "min_kilo": 4598,
-        "prom_bulto": 1086578,
-        "max_bulto": 1470000,
+        "cabezas": 3180,
+        "prom_kilo": 6639,
+        "max_kilo": 7536,
+        "min_kilo": 5442,
+        "prom_bulto": 988884,
+        "max_bulto": 1190000,
         "min_bulto": 800000
       },
       {
+        "peso": "160 a 180",
+        "cabezas": 5875,
+        "prom_kilo": 6193,
+        "max_kilo": 7378,
+        "min_kilo": 3994,
+        "prom_bulto": 1081860,
+        "max_bulto": 1240000,
+        "min_bulto": 715000
+      },
+      {
         "peso": "180 a 200",
-        "cabezas": 12804,
-        "prom_kilo": 6109,
-        "max_kilo": 7796,
-        "min_kilo": 5000,
-        "prom_bulto": 1186997,
-        "max_bulto": 1450000,
-        "min_bulto": 952750
+        "cabezas": 9143,
+        "prom_kilo": 6044,
+        "max_kilo": 7200,
+        "min_kilo": 3462,
+        "prom_bulto": 1156691,
+        "max_bulto": 1368000,
+        "min_bulto": 630000
       },
       {
         "peso": "200 a 230",
-        "cabezas": 17470,
-        "prom_kilo": 5989,
+        "cabezas": 18217,
+        "prom_kilo": 5851,
         "max_kilo": 7200,
-        "min_kilo": 4430,
-        "prom_bulto": 1298657,
-        "max_bulto": 1551000,
-        "min_bulto": 974400
+        "min_kilo": 3800,
+        "prom_bulto": 1270686,
+        "max_bulto": 1590000,
+        "min_bulto": 775200
       },
       {
         "peso": "230 a 260",
-        "cabezas": 13426,
-        "prom_kilo": 5701,
-        "max_kilo": 6950,
-        "min_kilo": 3922,
-        "prom_bulto": 1390757,
-        "max_bulto": 1702750,
-        "min_bulto": 1000000
+        "cabezas": 13743,
+        "prom_kilo": 5517,
+        "max_kilo": 6504,
+        "min_kilo": 4231,
+        "prom_bulto": 1355341,
+        "max_bulto": 1600000,
+        "min_bulto": 1100000
       },
       {
         "peso": "260 a 300",
-        "cabezas": 11560,
-        "prom_kilo": 5280,
-        "max_kilo": 6000,
-        "min_kilo": 3860,
-        "prom_bulto": 1485778,
-        "max_bulto": 1800000,
-        "min_bulto": 1100000
+        "cabezas": 12738,
+        "prom_kilo": 5218,
+        "max_kilo": 6050,
+        "min_kilo": 3333,
+        "prom_bulto": 1475776,
+        "max_bulto": 1710000,
+        "min_bulto": 900000
       },
       {
         "peso": "300 a 330",
-        "cabezas": 7861,
-        "prom_kilo": 5167,
-        "max_kilo": 6200,
-        "min_kilo": 4121,
-        "prom_bulto": 1640683,
-        "max_bulto": 1952000,
-        "min_bulto": 1320000
+        "cabezas": 7016,
+        "prom_kilo": 5045,
+        "max_kilo": 5611,
+        "min_kilo": 3841,
+        "prom_bulto": 1598918,
+        "max_bulto": 1776000,
+        "min_bulto": 1210000
       },
       {
         "peso": "330 a 370",
-        "cabezas": 5144,
-        "prom_kilo": 5036,
-        "max_kilo": 5650,
-        "min_kilo": 3313,
-        "prom_bulto": 1747905,
-        "max_bulto": 1921000,
-        "min_bulto": 1100000
+        "cabezas": 8625,
+        "prom_kilo": 4912,
+        "max_kilo": 5550,
+        "min_kilo": 3889,
+        "prom_bulto": 1713314,
+        "max_bulto": 1970250,
+        "min_bulto": 1360000
       },
       {
         "peso": "370 a 400",
-        "cabezas": 1479,
-        "prom_kilo": 4678,
-        "max_kilo": 5220,
-        "min_kilo": 4120,
-        "prom_bulto": 1819657,
-        "max_bulto": 1988000,
-        "min_bulto": 1590000
+        "cabezas": 2253,
+        "prom_kilo": 4611,
+        "max_kilo": 5108,
+        "min_kilo": 3476,
+        "prom_bulto": 1792457,
+        "max_bulto": 2008000,
+        "min_bulto": 1300000
       },
       {
         "peso": "+ de 400",
-        "cabezas": 1404,
-        "prom_kilo": 4333,
-        "max_kilo": 5000,
-        "min_kilo": 3820,
-        "prom_bulto": 1947749,
-        "max_bulto": 2234500,
-        "min_bulto": 1650000
+        "cabezas": 1916,
+        "prom_kilo": 4338,
+        "max_kilo": 4770,
+        "min_kilo": 3500,
+        "prom_bulto": 1878937,
+        "max_bulto": 2060000,
+        "min_bulto": 1500000
       }
     ],
     "hembras": [
@@ -245,14 +245,12 @@
         "prom_bulto": 1585455,
         "max_bulto": 1650000,
         "min_bulto": 1500000
-      }
-    ],
-    "mixtos": [
+      },
       {
         "peso": "-100",
         "cabezas": 167,
-        "prom_kilo": 10386.58,
-        "max_kilo": 11346.15,
+        "prom_kilo": 10387,
+        "max_kilo": 11346,
         "min_kilo": 7800,
         "prom_bulto": 877006,
         "max_bulto": 900000,
@@ -261,8 +259,8 @@
       {
         "peso": "100 a 130",
         "cabezas": 1006,
-        "prom_kilo": 7057.97,
-        "max_kilo": 8809.52,
+        "prom_kilo": 7058,
+        "max_kilo": 8810,
         "min_kilo": 5650,
         "prom_bulto": 832834,
         "max_bulto": 935000,
@@ -271,7 +269,7 @@
       {
         "peso": "130 a 150",
         "cabezas": 1861,
-        "prom_kilo": 6189.73,
+        "prom_kilo": 6190,
         "max_kilo": 7500,
         "min_kilo": 4920,
         "prom_bulto": 886009,
@@ -281,8 +279,8 @@
       {
         "peso": "150 a 170",
         "cabezas": 4779,
-        "prom_kilo": 5972.39,
-        "max_kilo": 7792.21,
+        "prom_kilo": 5972,
+        "max_kilo": 7792,
         "min_kilo": 5000,
         "prom_bulto": 980181,
         "max_bulto": 1200000,
@@ -291,8 +289,8 @@
       {
         "peso": "170 a 190",
         "cabezas": 6072,
-        "prom_kilo": 5770.15,
-        "max_kilo": 7017.54,
+        "prom_kilo": 5770,
+        "max_kilo": 7018,
         "min_kilo": 4700,
         "prom_bulto": 1053415,
         "max_bulto": 1292000,
@@ -301,7 +299,7 @@
       {
         "peso": "190 a 210",
         "cabezas": 5467,
-        "prom_kilo": 5693.01,
+        "prom_kilo": 5693,
         "max_kilo": 6150,
         "min_kilo": 5100,
         "prom_bulto": 1153421,
@@ -311,9 +309,9 @@
       {
         "peso": "210 a 250",
         "cabezas": 7130,
-        "prom_kilo": 5490.88,
+        "prom_kilo": 5491,
         "max_kilo": 6800,
-        "min_kilo": 4597.16,
+        "min_kilo": 4597,
         "prom_bulto": 1251006,
         "max_bulto": 1620000,
         "min_bulto": 970000
@@ -321,7 +319,7 @@
       {
         "peso": "250 a 290",
         "cabezas": 1245,
-        "prom_kilo": 5081.41,
+        "prom_kilo": 5081,
         "max_kilo": 6250,
         "min_kilo": 4380,
         "prom_bulto": 1362282,
@@ -331,7 +329,7 @@
       {
         "peso": "290 a 320",
         "cabezas": 435,
-        "prom_kilo": 4684.58,
+        "prom_kilo": 4685,
         "max_kilo": 6100,
         "min_kilo": 4300,
         "prom_bulto": 1415916,
@@ -341,7 +339,7 @@
       {
         "peso": "320 a 360",
         "cabezas": 134,
-        "prom_kilo": 4841.79,
+        "prom_kilo": 4842,
         "max_kilo": 5000,
         "min_kilo": 4670,
         "prom_bulto": 1585149,
@@ -368,87 +366,10 @@
         "max_bulto": 0,
         "min_bulto": 0
       }
-    ]
+    ],
+    "mixtos": []
   },
-  "vientres": [
-    {
-      "cat": "Vaquillonas S/servicio",
-      "cabezas": 1255,
-      "prom_bulto": 1705594,
-      "max_bulto": 2200000,
-      "min_bulto": 1325000
-    },
-    {
-      "cat": "Vaquillonas Con servicio",
-      "cabezas": 0,
-      "prom_bulto": 0,
-      "max_bulto": 0,
-      "min_bulto": 0
-    },
-    {
-      "cat": "Vaquillonas Preñez gar.",
-      "cabezas": 1921,
-      "prom_bulto": 2461447,
-      "max_bulto": 3240000,
-      "min_bulto": 1800000
-    },
-    {
-      "cat": "Vacas Sin servicio",
-      "cabezas": 3092,
-      "prom_bulto": 1224055,
-      "max_bulto": 1991250,
-      "min_bulto": 861250
-    },
-    {
-      "cat": "Vacas Con servicio",
-      "cabezas": 0,
-      "prom_bulto": 0,
-      "max_bulto": 0,
-      "min_bulto": 0
-    },
-    {
-      "cat": "Vacas Nuevas preñez gar.",
-      "cabezas": 1335,
-      "prom_bulto": 2336757,
-      "max_bulto": 2800000,
-      "min_bulto": 1680000
-    },
-    {
-      "cat": "Vacas Medio uso preñez gar.",
-      "cabezas": 848,
-      "prom_bulto": 1973597,
-      "max_bulto": 2350000,
-      "min_bulto": 1620000
-    },
-    {
-      "cat": "Vacas Usadas preñez gar.",
-      "cabezas": 1896,
-      "prom_bulto": 1701910,
-      "max_bulto": 2500000,
-      "min_bulto": 1000000
-    },
-    {
-      "cat": "Vacas Nuevas con Cría",
-      "cabezas": 3434,
-      "prom_bulto": 1496331,
-      "max_bulto": 2150000,
-      "min_bulto": 815000
-    },
-    {
-      "cat": "Vacas Medio uso con Cría",
-      "cabezas": 4605,
-      "prom_bulto": 1381275,
-      "max_bulto": 1860000,
-      "min_bulto": 1050000
-    },
-    {
-      "cat": "Vacas Usadas con Cría",
-      "cabezas": 9325,
-      "prom_bulto": 1112321,
-      "max_bulto": 1900000,
-      "min_bulto": 370000
-    }
-  ],
+  "vientres": [],
   "gordo": [
     {
       "cat": "Vacas gordas",
@@ -521,6 +442,6 @@
       "min_kilo": 2780
     }
   ],
-  "fecha_extraccion": "2026-12-03",
+  "fecha_extraccion": "2026-12-04",
   "url_fuente": "https://cacg.org.ar/precios"
 }
